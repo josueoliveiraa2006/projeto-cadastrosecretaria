@@ -1,0 +1,72 @@
+#cadastro_hub{
+text-align: center;
+vertical-align: middle;
+}
+
+.mensagem{
+    text-align: center;
+    vertical-align: sub;
+}
+
+body{
+    font-family:'Alan Sans';
+    background-color: cornsilk;
+    color: black;
+}
+
+#aluno-listagem {
+    display: flex;
+    flex-direction: column;  /* empilha os itens verticalmente */
+    justify-content: center; /* eixo principal (vertical) */
+    align-items: center;     /* eixo transversal (horizontal) */
+    height: 100%;            /* ocupa a tela inteira */
+    list-style: none;        /* remove os bullets do <ul> */
+    padding: 0;
+}
+
+
+/* Estilo básico dos inputs */
+#cadastro_hub input {
+  box-sizing: border-box;
+  width: 20%;
+  height: 3em;
+  margin: 0 0 1em;
+  padding: 1em;
+  border: 1px solid #ccc;
+  border-radius: 1.5em;
+  background: #fff;
+  outline: none;
+}
+
+/* Placeholder animado */
+#cadastro_hub input:focus {
+  border-color: #00bafa;
+}
+
+/* Placeholder visível */
+#cadastro_hub input::placeholder {
+  color: #898989;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Exemplo: mudar cor ao focar */
+#cadastro_hub input:focus::placeholder {
+  color: #00bafa;
+}
+
+#mensagem{
+    text-align: right;
+    vertical-align: middle;
+}
+
+#botao_enviar button{
+    border-radius: 40%;
+    cursor: pointer;
+    color: #ffffff;
+    border-style:none;
+    background-color: cadetblue;
+    width: 20%;
+    margin: 10px;
+
+}
+
